@@ -1,21 +1,16 @@
 import React from 'react';
+import './VideoLinkPageTemplate.css';
 
 function VideoLinkPageTemplate({ title, subtitle, description, videoSrc, imageSrc }) {
   return (
-    <div style={{ fontFamily: 'Futura', position: 'relative', color: 'black' }}>
-      <div style={{ textAlign: 'center' }}>
+    <div className="project-page-template">
+      <div className="project-page-media">
         {/* Conditionally render either video or image */}
         {imageSrc ? (
           <img
             src={imageSrc}
             alt={title}
-            style={{
-              width: '100%',
-              height: 'auto',
-              maxWidth: '900px',
-              border: 'none',
-              objectFit: 'cover',
-            }}
+            className="project-page-media-frame"
           />
         ) : (
           <iframe
@@ -25,23 +20,21 @@ function VideoLinkPageTemplate({ title, subtitle, description, videoSrc, imageSr
             title={title}
             frameBorder="0"
             allowFullScreen
+            className="project-page-media-frame"
           ></iframe>
         )}
       </div>
 
-      <div style={{ maxWidth: '800px', margin: '20px auto', lineHeight: '2', textAlign: 'left' }}>
+      <div className="project-page-copy">
         <h2>{title}</h2>
         {subtitle && (
-          <h4 style={{ color: 'gray', fontWeight: 'normal', marginTop: '-10px', marginBottom: '1px' }}>
+          <h4 className="project-page-subtitle">
             {subtitle}
           </h4>
         )}
         <p>{description}</p>
       </div>
 
-      <div className="row">
-        {/* Images or other content can go here if needed */}
-      </div>
     </div>
   );
 }

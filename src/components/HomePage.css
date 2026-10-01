@@ -1,0 +1,17 @@
+.home-page {
+  padding: 30px 20px 32px;
+}
+
+.home-section {
+  scroll-margin-top: 24px;
+}
+
+.home-page .films-container {
+  margin-top: 0;
+}
+
+@media screen and (max-width: 767px) {
+  .home-page {
+    padding: 20px 10px 24px;
+  }
+}

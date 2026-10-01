@@ -1,11 +1,9 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import './App.css'; 
 import NavBar from './components/NavBar'; 
-import ExperimentalPage from './components/ExperimentalPage'; 
 import About from './components/About'; 
-import NarrativePage from './components/NarrativePage';
-import CommercialPage from './components/CommercialPage';
+import HomePage from './components/HomePage';
 import IWantMyVmagPage from './components/IWantMyVMagPage';
 import AJourneyOutWestPage from './components/AJourneyOutWestPage';
 import NightlifeArchetypesPage from './components/NightlifeArchetypes'
@@ -21,6 +19,17 @@ import VMagWater from './components/VMagWater';
 import HotelFiction from './components/HotelFiction';
 import PleaseHoldPage from './components/PleaseHoldPage';
 import ToWhomILetGo from './components/ToWhomILetGo'; // Assuming you have this component
+import OffTheDeckPage from './components/OffTheDeckPage';
+
+function ScrollToTop() {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    if (!hash) window.scrollTo(0, 0);
+  }, [pathname, hash]);
+
+  return null;
+}
 
 function App() {
   useEffect(() => {
@@ -30,12 +39,13 @@ function App() {
   return (
     <Router>
       <div>
+        <ScrollToTop />
         <NavBar /> 
         <Routes> 
-          <Route exact path="/" element={<ExperimentalPage />} /> 
+          <Route exact path="/" element={<HomePage />} /> 
           <Route path="/about" element={<About />} /> 
-          <Route path="/narrative" element={<NarrativePage/>}/>
-          <Route path="/commercial" element={<CommercialPage/>}/>
+          <Route path="/narrative" element={<Navigate to="/#films" replace />} />
+          <Route path="/commercial" element={<Navigate to="/#commercial" replace />} />
           <Route path="/i-want-my-vmag" element={<IWantMyVmagPage />} /> 
           <Route path="/a-journey-out-west" element={<AJourneyOutWestPage />} /> 
           <Route path="/nightlife-archetypes" element={<NightlifeArchetypesPage />} /> 
@@ -50,6 +60,7 @@ function App() {
           <Route path='/hotel-fiction' element={<HotelFiction/>}/>
           <Route path='/please-hold' element={<PleaseHoldPage/>}/>
           <Route path='/to-whom-i-let-go' element={<ToWhomILetGo/>}/>
+          <Route path='/off-the-deck' element={<OffTheDeckPage/>}/>
           
         </Routes>
         <BottomBar/>

@@ -1,0 +1,41 @@
+.project-details {
+  width: calc(100% - 40px);
+  max-width: 800px;
+  margin: 20px auto;
+  box-sizing: border-box;
+  color: #000;
+  font-family: 'Futura', sans-serif;
+}
+
+.project-details-heading {
+  margin: 28px 0 10px;
+}
+
+.project-festivals {
+  line-height: 2;
+}
+
+.project-detail-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 16px;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.project-detail-row-names-only {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media screen and (max-width: 600px) {
+  .project-details {
+    width: calc(100% - 32px);
+    margin: 16px auto;
+  }
+
+  .project-detail-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+    margin: 12px 0;
+  }
+}

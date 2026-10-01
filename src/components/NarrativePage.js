@@ -4,74 +4,55 @@ import ISeeYouStillImage from '../assets/images/ISeeYouStill.jpg';
 import BreatheStillImage from '../assets/images/BreatheStill.jpg';
 import PleaseHoldStillImage from '../assets/images/PleaseHoldStill.jpg';
 import ToWhomILetGoStillImage from '../assets/images/ToWhomILetGoStill.jpg';
+import OffTheDeckStillImage from '../assets/images/OfftheDeckStill.png';
+import IWantMyVmagPhoto from '../assets/images/IWantMyVMAGPhoto.png';
+import './NarrativePage.css';
 
 function NarrativePage() {
   return (
-    <div style={{ textAlign: 'center', marginTop: '30px', fontFamily: 'Futura, sans-serif' }}>
-      {/* To Whom I Let Go Page Link */}
-      <Link to="/to-whom-i-let-go" className="image-link" style={{ display: 'block', margin: '0 auto', position: 'relative' }}>
-        <img src={ToWhomILetGoStillImage} alt="To Whom I Let Go Still" className="narrative-image" />
-        <div className="image-title">To Whom I Let Go</div>
-      </Link>
-      
-      {/* Please Hold Page Link */}
-      <Link to="/please-hold" className="image-link" style={{ display: 'block', margin: '30px auto 0', position: 'relative' }}>
-        <img src={PleaseHoldStillImage} alt="Please Hold Still" className="narrative-image" />
-        <div className="image-title">Please Hold</div>
-      </Link>
-      
-      {/* Breathe Page Link */}
-      <Link to="/breathe" className="image-link" style={{ display: 'block', margin: '30px auto 0', position: 'relative' }}>
-        <img src={BreatheStillImage} alt="Breathe Still" className="narrative-image" />
-        <div className="image-title">Breathe</div>
-      </Link>
-
-      {/* I See You Page Link */}
-      <Link to="/i-see-you" className="image-link" style={{ display: 'block', margin: '30px auto 0', position: 'relative' }}>
-        <img src={ISeeYouStillImage} alt="I See You Still" className="narrative-image" />
-        <div className="image-title">I See You</div>
-      </Link>
-
-      <style>
-        {`
-          .image-link {
-            transition: transform 0.3s ease-in-out; 
-            position: relative;
-            display: inline-block;
-          }
-
-          .image-link:hover {
-            transform: scale(1.03); 
-            z-index: 1;
-          }
-
-          .narrative-image {
-            max-width: 50%;
-            width: auto;
-            height: auto;
-            display: block;
-            margin: 0 auto;
-          }
-
-          .image-title {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            color: white;
-            text-align: center;
-            font-family: 'Futura', sans-serif;
-            font-size: 16px;
-            text-transform: uppercase;
-            opacity: 0;
-            transition: opacity 0.3s ease-in-out;
-          }
-
-          .image-link:hover .image-title {
-            opacity: 1;
-          }
-        `}
-      </style>
+    <div className="films-container">
+      <div className="films-row">
+        <Link to="/off-the-deck" className="films-image-link films-off-the-deck">
+          <div className="films-overlay-container">
+            <img src={OffTheDeckStillImage} alt="Off the Deck Still" className="films-image" />
+            <div className="films-title">Off the Deck</div>
+          </div>
+        </Link>
+        <Link to="/to-whom-i-let-go" className="films-image-link">
+          <div className="films-overlay-container">
+            <img src={ToWhomILetGoStillImage} alt="To Whom I Let Go Still" className="films-image" />
+            <div className="films-title">To Whom I Let Go</div>
+          </div>
+        </Link>
+      </div>
+      <div className="films-row">
+        <Link to="/please-hold" className="films-image-link">
+          <div className="films-overlay-container">
+            <img src={PleaseHoldStillImage} alt="Please Hold Still" className="films-image" />
+            <div className="films-title">Please Hold</div>
+          </div>
+        </Link>
+        <Link to="/breathe" className="films-image-link">
+          <div className="films-overlay-container">
+            <img src={BreatheStillImage} alt="Breathe Still" className="films-image" />
+            <div className="films-title">Breathe</div>
+          </div>
+        </Link>
+      </div>
+      <div className="films-row">
+        <Link to="/i-see-you" className="films-image-link">
+          <div className="films-overlay-container">
+            <img src={ISeeYouStillImage} alt="I See You Still" className="films-image" />
+            <div className="films-title">I See You</div>
+          </div>
+        </Link>
+        <Link to="/i-want-my-vmag" className="films-image-link">
+          <div className="films-overlay-container">
+            <img src={IWantMyVmagPhoto} alt="I Want My Vmag" className="films-image" />
+            <div className="films-title">I Want My Vmag</div>
+          </div>
+        </Link>
+      </div>
     </div>
   );
 }

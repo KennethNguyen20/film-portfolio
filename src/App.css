@@ -1,78 +1,135 @@
-.navbar {
-  background-color: #dedfd9;
-  color: #fff;
-  padding: 10px 20px;
-  max-width: 100%;
+.site-header {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 72px;
   box-sizing: border-box;
+  background: #fff;
 }
 
-.navbar .top-row {
+.site-heading {
   display: flex;
+  align-items: baseline;
   justify-content: center;
-  font-family: 'Futura', sans-serif; 
-  align-items: center; 
-  margin-bottom: 10px;
-  flex-wrap: wrap;
-}
-
-.navbar .top-row .logo {
-  margin-right: 5px;
-  margin-top: 10px;
-  color: #000000; 
-  text-decoration: none; 
-  cursor: pointer; 
-  font-size: 30px;
+  gap: 10px;
+  color: #111;
+  font-family: 'Futura', sans-serif;
   text-align: center;
-}
-
-.navbar .top-row .subtitle {
-  margin-left: 5px;
-  margin-top: 10px;
-  color: #000000; 
-  text-decoration: none; 
-  cursor: pointer; 
-  font-size: 25px;
-  text-align: center;
-}
-
-.navbar .bottom-row {
-  display: flex;
-  justify-content: center;
-}
-
-.navbar .bottom-row a {
-  margin: 0 40px;
-  margin-bottom: 10px;
-  color: #9c2a2a;
   text-decoration: none;
-  font-family: 'Futura', sans-serif; 
+}
+
+.site-name {
+  font-size: 30px;
+}
+
+.site-subtitle {
+  font-size: 24px;
+}
+
+.menu-toggle {
+  position: fixed;
+  z-index: 30;
+  top: 18px;
+  left: 18px;
+  display: flex;
+  width: 44px;
+  height: 44px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: #111;
+}
+
+.menu-toggle:focus-visible,
+.side-navigation a:focus-visible,
+.navigation-backdrop:focus-visible {
+  outline: 2px solid #9c2a2a;
+  outline-offset: 3px;
+}
+
+.navigation-backdrop {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  background: rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+}
+
+.side-navigation {
+  position: fixed;
+  z-index: 25;
+  inset: 0 auto 0 0;
+  display: flex;
+  width: min(300px, 82vw);
+  flex-direction: column;
+  gap: 28px;
+  padding: 92px 32px 32px;
+  box-sizing: border-box;
+  background: #fff;
+  box-shadow: 8px 0 28px rgba(0, 0, 0, 0.12);
+  animation: navigation-enter 180ms ease-out;
+}
+
+.side-navigation a {
+  color: #111;
+  font-family: 'Futura', sans-serif;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.side-navigation a:hover {
+  color: #9c2a2a;
+}
+
+@keyframes navigation-enter {
+  from {
+    transform: translateX(-16px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
 }
 
 @media screen and (max-width: 767px) {
-  .navbar {
-    padding: 5px 10px;
+  .site-header {
+    min-height: 72px;
+    padding: 10px 58px;
   }
 
-  .navbar .top-row {
+  .site-heading {
     flex-direction: column;
     align-items: center;
-    margin-bottom: 5px;
+    gap: 0;
   }
 
-  .navbar .top-row .logo {
-    font-size: 24px;
+  .site-name {
+    font-size: 22px;
   }
 
-  .navbar .top-row .subtitle {
-    font-size: 20px;
+  .site-subtitle {
+    font-size: 18px;
   }
 
-  .navbar .bottom-row {
-    flex-direction: column; 
-    align-items: center; 
-  }
-
-  .navbar .bottom-row a {
-    margin: 10px 0; 
+  .menu-toggle {
+    top: 10px;
+    left: 10px;
   }
 }
