@@ -1,8 +1,8 @@
 import VideoLinkPageTemplate from './VideoLinkPageTemplate';
-import ProjectDetails from './ProjectDetails';
 
 function TheMothPage() {
   const title = "WELCOME TO THE MOTH";
+  const subtitle = "Commercial · 2024";
   const description = "2024 Commercial for The Moth: Mainstage. Shot at Paramount Theater in Charlottesville, VA.";
   const videoSrc = "https://www.youtube.com/embed/jf6e6NHTnDA?vq=hd1080";
 
@@ -24,9 +24,15 @@ function TheMothPage() {
 
   return (
     <div className="the-moth-page">
-      <VideoLinkPageTemplate title={title} description={description} videoSrc={videoSrc} />
-
-      <ProjectDetails credits={credits} cast={keycast} castHeading="STORIES BY" />
+      <VideoLinkPageTemplate
+        title={title}
+        subtitle={subtitle}
+        description={description}
+        videoSrc={videoSrc}
+        credits={credits}
+        cast={keycast}
+        castHeading="STORIES BY"
+      />
 
       {/* Media query for smaller devices */}
       <style>
@@ -38,11 +44,6 @@ function TheMothPage() {
           @media screen and (max-width: 767px) {
             .the-moth-page {
               padding: 0 10px; /* Add padding to sides for smaller devices */
-            }
-
-            iframe {
-              width: 100%; /* Make the video fill the width of the container */
-              height: 400px; /* Make the video taller to avoid squishing */
             }
             
             .row {

@@ -1,11 +1,10 @@
 import React from 'react';
 import VideoLinkPageTemplate from './VideoLinkPageTemplate';
-import ProjectDetails from './ProjectDetails';
 import OffTheDeckStill from '../assets/images/OfftheDeckStill.png';
 
 function OffTheDeckPage() {
-  const title = 'OFF THE DECK (2026)';
-  const subtitle = 'Short Film, 17 mins';
+  const title = 'OFF THE DECK';
+  const subtitle = 'Short Film · 17 min · 2026';
   const description = 'A young DJ begins to face a rift in his personal life upon meeting an enigmatic manager, who tries to promote his services online.';
   const festivals = [
     'Alexandria Film Festival 2026',
@@ -30,8 +29,10 @@ function OffTheDeckPage() {
         subtitle={subtitle}
         description={description}
         imageSrc={OffTheDeckStill}
+        festivals={festivals}
+        credits={credits}
+        cast={cast}
       />
-      <ProjectDetails festivals={festivals} credits={credits} cast={cast} />
     </main>
   );
 }

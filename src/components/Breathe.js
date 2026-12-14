@@ -1,10 +1,9 @@
 import React from 'react';
 import VideoLinkPageTemplate from './VideoLinkPageTemplate';
-import ProjectDetails from './ProjectDetails';
 
 function Breathe() {
-  const title = "BREATHE (2025)";
-  const subtitle = "Short Film, 7mins";
+  const title = "BREATHE";
+  const subtitle = "Short Film · 7 min · 2025";
   const description = "A young man grappling with the death of his brother, learns to confront his pain and comfort his innocent sister, finding unexpected solace in their shared vulnerability.";
   const videoSrc = 'https://player.vimeo.com/video/1096765688?h=1c817d489f';
 
@@ -34,10 +33,10 @@ function Breathe() {
         subtitle={subtitle}
         description={description}
         videoSrc={videoSrc}
+        festivals={festivals}
+        credits={credits}
+        cast={keycast}
       />
-      
-      <ProjectDetails festivals={festivals} credits={credits} cast={keycast} />
-
     </div>
   );
 }

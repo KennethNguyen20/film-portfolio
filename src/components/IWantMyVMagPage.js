@@ -9,7 +9,8 @@ import Image5 from '../assets/images/IWantMyVMAGStills/Still5.png';
 import Image6 from '../assets/images/IWantMyVMAGStills/Still6.png';
 
 function IWantMyVMagPage() {
-  const title = "I Want My VMAG";
+  const title = "I WANT MY VMAG";
+  const subtitle = "Commercial · 2023";
   const description = "Directed a captivating commercial for the VMagazine Fall 2023 print issue.  Shot using a camcorder to emulate the distinctive feel of the 1980s, blending marketing with the vintage essence of the era.";
   const videoSrc = "https://www.youtube.com/embed/u5NaMpZ4pDo?vq=hd1080";
 
@@ -45,13 +46,13 @@ function IWantMyVMagPage() {
 
   return (
     <div>
-      <VideoLinkPageTemplate title={title} description={description} videoSrc={videoSrc} />
-      <div className="row">
+      <VideoLinkPageTemplate title={title} subtitle={subtitle} description={description} videoSrc={videoSrc} />
+      <div className="vmag-stills-row">
         <img src={Image1} alt="Shake" style={imageStyle} onClick={() => handleImageClick(Image1)} />
         <img src={Image2} alt="Title Card" style={imageStyle} onClick={() => handleImageClick(Image2)} />
         <img src={Image3} alt="Thought Bubble" style={imageStyle} onClick={() => handleImageClick(Image3)} />
       </div>
-      <div className='row'>
+      <div className="vmag-stills-row">
         <img src={Image4} alt="Eye Title Card" style={imageStyle} onClick={() => handleImageClick(Image4)} />
         <img src={Image5} alt="Angry" style={imageStyle} onClick={() => handleImageClick(Image5)} />
         <img src={Image6} alt="Wink" style={imageStyle} onClick={() => handleImageClick(Image6)} />
@@ -65,24 +66,10 @@ function IWantMyVMagPage() {
       {/* Media query for smaller devices */}
       <style>
         {`
-          .row {
+          .vmag-stills-row {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-          }
-          @media screen and (max-width: 767px) {
-            iframe {
-              width: 95%; /* Make the video fill the width of the container */
-              height: 300px;
-            }
-            .row {
-              flex-direction: column;
-              align-items: center;
-            }
-            .row img {
-              width: 100%;
-              
-            }
           }
         `}
       </style>

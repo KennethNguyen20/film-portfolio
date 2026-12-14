@@ -72,10 +72,6 @@ function NightlifeArchetypesPage() {
             justify-content: center;
           }
           @media screen and (max-width: 767px) {
-            iframe {
-              width: 95%; /* Make the video fill the width of the container */
-              height: 300px;
-            }
             .row {
               flex-direction: column;
               align-items: center;

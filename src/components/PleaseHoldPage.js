@@ -1,11 +1,10 @@
 import React from 'react';
 import VideoLinkPageTemplate from './VideoLinkPageTemplate';
-import ProjectDetails from './ProjectDetails';
 import PleaseHoldImage from '../assets/images/PleaseHoldStill.jpg';
 
 function Breathe() {
-  const title = "PLEASE HOLD (2025)";
-  const subtitle = "Short Film, 6mins";
+  const title = "PLEASE HOLD";
+  const subtitle = "Short Film · 6 min · 2025";
   const description = "After waking up in a desolate field, a man follows a strange series of rotary phones that lead him through corporate hotlines and empty pleasantries, forcing him to confront his work-driven identity.";
   const imageSrc = PleaseHoldImage;
 
@@ -33,15 +32,11 @@ function Breathe() {
         subtitle={subtitle}
         description={description}
         imageSrc={imageSrc} // Pass the image source instead of the video.
-      />
-      
-      <ProjectDetails
         festivals={festivals}
-        festivalHeading="AWARDS"
         credits={credits}
         cast={keycast}
+        festivalHeading="AWARDS"
       />
-
     </div>
   );
 }

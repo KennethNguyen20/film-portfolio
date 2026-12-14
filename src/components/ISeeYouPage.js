@@ -1,10 +1,9 @@
 import React from 'react';
 import VideoLinkPageTemplate from './VideoLinkPageTemplate';
-import ProjectDetails from './ProjectDetails';
 
 function ISeeYouPage() {
-  const title = "I SEE YOU (2023)";
-  const subtitle = "Short Film, 15mins";
+  const title = "I SEE YOU";
+  const subtitle = "Short Film · 15 min · 2023";
   const description = "Facing imminent blindness, Andy stubbornly insists on handling his condition alone. However, his sense of independence is challenged when his sister Anna comes to visit.";
   const videoSrc = "https://www.youtube.com/embed/SYOULxypMoA";
 
@@ -31,10 +30,15 @@ function ISeeYouPage() {
 
   return (
     <div>
-      <VideoLinkPageTemplate title={title} subtitle={subtitle} description={description} videoSrc={videoSrc} />
-      
-      <ProjectDetails festivals={festivals} credits={credits} cast={keycast} />
-
+      <VideoLinkPageTemplate
+        title={title}
+        subtitle={subtitle}
+        description={description}
+        videoSrc={videoSrc}
+        festivals={festivals}
+        credits={credits}
+        cast={keycast}
+      />
     </div>
   );
 }

@@ -4,6 +4,7 @@ import VideoLinkPageTemplate from './VideoLinkPageTemplate';
 
 function Jetsweat() {
   const title = "A HEALTHIER TOMORROW";
+  const subtitle = "Commercial · 2024";
   const description = "Part of the JETSWEAT 2024 marketing campaign, aligning with the company’s expansion from a fitness-centric platform to a comprehensive health-focused service.";
   const videoSrc = "https://www.youtube.com/embed/Uye0qF0k13s?vq=hd1080";
 
@@ -29,7 +30,7 @@ function Jetsweat() {
 
   return (
     <div>
-      <VideoLinkPageTemplate title={title} description={description} videoSrc={videoSrc} />
+      <VideoLinkPageTemplate title={title} subtitle={subtitle} description={description} videoSrc={videoSrc} />
       
       {modalImage && (
         <div style={modalStyle} onClick={closeModal}>
@@ -46,10 +47,6 @@ function Jetsweat() {
             justify-content: center;
           }
           @media screen and (max-width: 767px) {
-            iframe {
-              width: 95%; /* Make the video fill the width of the container */
-              height: 300px;
-            }
             .row {
               flex-direction: column;
               align-items: center;

@@ -1,11 +1,10 @@
 import React from 'react';
 import VideoLinkPageTemplate from './VideoLinkPageTemplate';
-import ProjectDetails from './ProjectDetails';
 import ToWhomILetGoStill from '../assets/images/ToWhomILetGoStill.jpg';
 
 function Breathe() {
-  const title = "TO WHOM I LET GO (2026)";
-  const subtitle = "Short Film, 12 mins";
+  const title = "TO WHOM I LET GO";
+  const subtitle = "Short Film · 12 min · 2026";
   const description = "In the quiet streets of Siena, a young man confronts the weight of his past and the silence he’s built around himself, forcing him to face a truth he’s long avoided.";
   const imageSrc = ToWhomILetGoStill;
 
@@ -33,11 +32,11 @@ function Breathe() {
         title={title}
         subtitle={subtitle}
         description={description}
-        imageSrc={imageSrc} // Pass the image source instead of the video.
+        imageSrc={imageSrc}
+        festivals={festivals}
+        credits={credits}
+        cast={keycast}
       />
-      
-      <ProjectDetails festivals={festivals} credits={credits} cast={keycast} />
-
     </div>
   );
 }
