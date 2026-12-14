@@ -1,3 +1,18 @@
+.app-shell {
+  min-height: 100vh;
+  background: var(--site-background);
+  color: var(--site-foreground);
+}
+
+.app-shell[data-theme='dark'] {
+  --site-background: #171717;
+  --site-foreground: #f2f1ed;
+  --site-muted-foreground: #aaa;
+  --site-border: #555;
+  --site-control-hover: #303030;
+  color-scheme: dark;
+}
+
 .site-header {
   position: relative;
   z-index: 10;
@@ -7,7 +22,7 @@
   justify-content: space-between;
   padding: 12px 4.5vw;
   box-sizing: border-box;
-  background: #fff;
+  background: var(--site-background);
 }
 
 .site-header-home {
@@ -23,7 +38,7 @@
   display: flex;
   align-items: baseline;
   justify-content: flex-start;
-  color: #111;
+  color: var(--site-foreground);
   font-family: 'Futura', sans-serif;
   text-decoration: none;
 }
@@ -44,7 +59,7 @@
 }
 
 .site-navigation a {
-  color: #111;
+  color: var(--site-foreground);
   font-family: 'Futura', sans-serif;
   font-size: 12px;
   letter-spacing: 0.1em;
@@ -64,6 +79,40 @@
 
 .site-navigation a:hover {
   color: #9c2a2a;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 20px;
+  margin-top: 20px;
+  padding: 10px 16px;
+  background: var(--site-background);
+  color: var(--site-foreground);
+  font-family: 'Futura', sans-serif;
+  font-size: 10px;
+  text-align: center;
+}
+
+.theme-toggle {
+  padding: 5px 9px;
+  border: 1px solid var(--site-foreground);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--site-foreground);
+  font: inherit;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--site-control-hover);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid #9c2a2a;
+  outline-offset: 3px;
 }
 
 @media screen and (max-width: 767px) {

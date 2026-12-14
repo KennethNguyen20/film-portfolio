@@ -1,7 +1,7 @@
 .about-page {
   width: min(91%, 1360px);
   margin: 24px auto 60px;
-  color: #111;
+  color: var(--site-foreground);
   font-family: 'Futura', sans-serif;
 }
 
@@ -34,6 +34,10 @@
   border-radius: 5px;
 }
 
+.about-image:first-child img {
+  filter: brightness(1.05) saturate(1.15);
+}
+
 .about-content {
   min-width: 0;
   line-height: 1.7;
@@ -61,17 +65,17 @@
 .about-links a {
   display: inline-block;
   padding: 7px 12px;
-  border: 1px solid #111;
+  border: 1px solid var(--site-foreground);
   border-radius: 2px;
-  background-color: #fff;
-  color: #111;
+  background-color: var(--site-background);
+  color: var(--site-foreground);
   font-size: 14px;
   text-decoration: none;
   transition: background-color 0.3s ease;
 }
 
 .about-links a:hover {
-  background-color: #ededed;
+  background-color: var(--site-control-hover);
 }
 
 .about-links a:focus-visible,
@@ -86,7 +90,7 @@
 
 .press-header {
   padding-bottom: 24px;
-  border-bottom: 1px solid #999;
+  border-bottom: 1px solid var(--site-border);
   margin-bottom: 32px;
 }
 
@@ -161,8 +165,8 @@
   gap: 12px;
   margin-top: auto;
   padding-bottom: 4px;
-  border-bottom: 1px solid #111;
-  color: #111;
+  border-bottom: 1px solid var(--site-foreground);
+  color: var(--site-foreground);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.08em;

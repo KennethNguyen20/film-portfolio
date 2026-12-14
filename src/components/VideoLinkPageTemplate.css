@@ -1,7 +1,7 @@
 .project-page {
   padding: 22px 0 36px;
-  background: #fff;
-  color: #111;
+  background: var(--site-background);
+  color: var(--site-foreground);
   font-family: 'Futura', sans-serif;
 }
 
@@ -12,7 +12,7 @@
 }
 
 .project-page-back {
-  color: #777;
+  color: var(--site-muted-foreground);
   font-size: 11px;
   letter-spacing: 0.08em;
   text-decoration: none;
@@ -21,7 +21,7 @@
 
 .project-page-back:hover,
 .project-page-pagination a:hover {
-  color: #111;
+  color: var(--site-foreground);
 }
 
 .project-page-content {
@@ -66,7 +66,7 @@
 }
 
 .project-page-pagination a {
-  color: #111;
+  color: var(--site-foreground);
   font-size: 13px;
   text-decoration: none;
 }

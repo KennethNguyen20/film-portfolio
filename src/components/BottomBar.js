@@ -1,9 +1,18 @@
 import React from 'react';
 
-function BottomNavbar() {
+function BottomNavbar({ theme, onToggleTheme }) {
   return (
-    <footer style={{ backgroundColor: '#ffffff', color: '#000', textAlign: 'center', padding: '10px 0', marginTop: '20px', fontFamily: 'Futura, sans-serif', fontSize: '10px' }}>
-      &copy; 2027 Kenneth Nguyen. All Rights Reserved.
+    <footer className="site-footer">
+      <span>&copy; 2027 Kenneth Nguyen. All Rights Reserved.</span>
+      <button
+        className="theme-toggle"
+        type="button"
+        aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
+        aria-pressed={theme === 'dark'}
+        onClick={onToggleTheme}
+      >
+        {theme === 'light' ? 'Dark mode' : 'Light mode'}
+      </button>
     </footer>
   );
 }

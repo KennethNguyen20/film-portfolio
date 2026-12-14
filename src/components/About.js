@@ -1,6 +1,6 @@
 import React from 'react';
 import bolexPic from '../assets/images/bolex.jpg';
-import KennethRFN from '../assets/images/Kenneth Jaden Rob.jpg';
+import HeadshotVAFF from '../assets/images/headshotVAFF.jpg';
 import JammelBike from '../assets/images/JammelBike.png';
 import OffTheDeckStill from '../assets/images/OfftheDeckStill.png';
 import ToWhomILetGoStill from '../assets/images/ToWhomILetGoStill.jpg';
@@ -45,7 +45,7 @@ function About() {
       <section className="about-intro">
         <div className="about-images">
           <figure className="about-image">
-            <img src={KennethRFN} alt="Kenneth Nguyen speaking during a film festival Q&A" />
+            <img src={HeadshotVAFF} alt="Kenneth Nguyen speaking at the Virginia Film Festival" />
           </figure>
           <figure className="about-image">
             <img src={bolexPic} alt="Kenneth Nguyen filming with a Bolex camera" />

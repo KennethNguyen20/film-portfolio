@@ -60,6 +60,10 @@
   font-size: 13px;
 }
 
+.app-shell[data-theme='dark'] .project-festival-item img {
+  filter: brightness(0) invert(1);
+}
+
 .project-credits-column {
   min-width: 0;
 }

@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import './App.css'; 
 import NavBar from './components/NavBar'; 
@@ -32,13 +32,21 @@ function ScrollToTop() {
 }
 
 function App() {
+  const [theme, setTheme] = useState(() => (
+    window.localStorage.getItem('site-theme') === 'dark' ? 'dark' : 'light'
+  ));
+
   useEffect(() => {
     document.title = "KENNETH NGUYEN";
   }, []);
 
+  useEffect(() => {
+    window.localStorage.setItem('site-theme', theme);
+  }, [theme]);
+
   return (
     <Router>
-      <div>
+      <div className="app-shell" data-theme={theme}>
         <ScrollToTop />
         <NavBar /> 
         <Routes> 
@@ -63,7 +71,12 @@ function App() {
           <Route path='/off-the-deck' element={<OffTheDeckPage/>}/>
           
         </Routes>
-        <BottomBar/>
+        <BottomBar
+          theme={theme}
+          onToggleTheme={() => setTheme((currentTheme) => (
+            currentTheme === 'light' ? 'dark' : 'light'
+          ))}
+        />
       </div>
     </Router>
   );
